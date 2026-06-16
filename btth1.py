@@ -39,7 +39,6 @@ class BankAccount:
         cls.transaction_fee = new_fee
         return True
 
-    # Nạp tiền
     def deposit(self, amount):
         if amount <= 0:
             print("Số tiền giao dịch phải lớn hơn 0")
@@ -48,7 +47,6 @@ class BankAccount:
         self.__balance += amount
         return True
 
-    # Rút tiền
     def withdraw(self, amount):
         if amount <= 0:
             print("Số tiền giao dịch phải lớn hơn 0")
@@ -63,7 +61,6 @@ class BankAccount:
         self.__balance -= total
         return True
 
-    # Hiển thị thông tin
     def display_info(self):
         print(f"Ngân hàng: {BankAccount.bank_name}")
         print(f"Số tài khoản: {self.account_number}")
